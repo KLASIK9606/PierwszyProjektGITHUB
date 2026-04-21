@@ -1,0 +1,32 @@
+bin/
+obj/
+## Katalogi budowania
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+## Pliki użytkownika Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Pliki NuGet
+packages/
+*.nupkg
+
+## Pliki konfiguracyjne z danymi wrażliwymi
+appsettings.Development.json
+*.env
+
+## Logi i pliki tymczasowe
+logs/
+*.log
+*.tmp
+*.cache
+
+## Pliki systemowe
+.DS_Store
+Thumbs.db
