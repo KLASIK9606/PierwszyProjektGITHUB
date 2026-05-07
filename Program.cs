@@ -1,15 +1,7 @@
-using System;
-
-namespace MojPierwszyProjekt
+static void Main(string[] args)
 {
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Kalkulator");
-            Console.WriteLine("2 + 3 = " + Kalkulator.Dodaj(2, 3));
-            Console.WriteLine("10 - 4 = " + Kalkulator.Odejmij(10, 4));
-            Console.ReadLine();
-        }
-    }
+    Console.WriteLine("=== Calculator v2.0 ===");
+    Console.WriteLine("Welcome! This is your calculator.");
+    Console.WriteLine("2 + 3 = " + Kalkulator.Dodaj(2, 3));
+    Console.ReadLine();
 }
