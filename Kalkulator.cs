@@ -29,5 +29,10 @@ namespace MojPierwszyProjekt
         {
             return Math.Pow(podstawa, wykladnik);
         }
+
+        public static double Modulo(int a, int b)
+        {
+            return a % b 
+        }
     }
 }
