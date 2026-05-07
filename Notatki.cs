@@ -9,6 +9,7 @@ namespace MojPierwszyProjekt
     Console.WriteLine("Notatki z projektu Kalkulator:");
     Console.WriteLine("- v1.0: dodano dodawanie i odejmowanie");
     Console.WriteLine("- v2.0: dodano mnożenie, dzielenie, potęgowanie");
+    Console.Writeline("Zmiana aby zobacyzc jak to wszystko dziala")
 }
         
     }
