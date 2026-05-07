@@ -17,11 +17,17 @@ namespace MojPierwszyProjekt
         {
             return a * b;
         }
+
         public static double Podziel(int a, int b)
         {
             if (b == 0)
                 throw new DivideByZeroException("Nie można dzielić przez zero!");
             return (double)a / b;
+        }
+
+        public static double Potega(int podstawa, int wykladnik)
+        {
+            return Math.Pow(podstawa, wykladnik);
         }
     }
 }
