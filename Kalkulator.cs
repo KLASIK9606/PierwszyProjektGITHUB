@@ -34,5 +34,10 @@ namespace MojPierwszyProjekt
         {
             return a % b 
         }
+        public static double BezwzglednaWartosc(int a, int b)
+        {
+            if (a >= 0) {return a} else return (a * (-1))
+            if (b >= 0) { return b} else return (b * (-1))
+        }
     }
 }
